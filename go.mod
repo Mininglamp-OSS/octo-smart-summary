@@ -1,6 +1,6 @@
 module github.com/Mininglamp-OSS/octo-smart-summary
 
-go 1.25
+go 1.25.0
 
 require (
 	github.com/daulet/tokenizers v1.27.0
@@ -12,7 +12,7 @@ require (
 	github.com/pkoukk/tiktoken-go v0.1.8
 	github.com/robfig/cron/v3 v3.0.1
 	github.com/rubenv/sql-migrate v1.7.1
-	golang.org/x/text v0.21.0
+	golang.org/x/text v0.39.0
 	gopkg.in/yaml.v3 v3.0.1
 	gorm.io/driver/mysql v1.5.2
 	gorm.io/driver/sqlite v1.6.0
